@@ -207,12 +207,12 @@ f.addEventListener('submit', async ev => {
   try {
     await abrir(v);
     e.textContent = '';
-    try { sessionStorage.setItem('naca_clave', v); } catch (_) {}
+    try { localStorage.setItem('naca_clave', v); } catch (_) {}
   } catch (_) {
     e.textContent = 'Se necesita renovación, poner contraseña.';
   }
 });
-try { const v = sessionStorage.getItem('naca_clave'); if (v) abrir(v).catch(() => {}); } catch (_) {}
+try { const v = localStorage.getItem('naca_clave'); if (v) abrir(v).catch(() => {}); } catch (_) {}
 }
 
 </script>
